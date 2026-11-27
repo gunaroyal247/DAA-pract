@@ -100,3 +100,33 @@ Prim’s Algorithm is a greedy algorithm used to find the Minimum Spanning Tree 
 CONCLUSION :
 
 Prim’s Algorithm efficiently finds the Minimum Spanning Tree of a connected, weighted graph. It selects the minimum-cost edge at each step while avoiding cycles and connects all vertices with minimum total weight. The Python implementation demonstrates how user input can be used to construct the graph and generate the MST. Overall, Prim’s Algorithm is a useful and simple technique for solving network and graph optimization problems.
+
+# PRACTICAL - 10
+
+SUMMARY :
+
+ Kruskal’s algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It selects edges in increasing order of weight while avoiding cycles. The algorithm continues until all vertices are connected with \\(V-1\\) edges. It helps minimize the total cost of connecting all vertices in a graph.
+
+CONCLUSION :
+
+Kruskal’s algorithm is an efficient greedy algorithm used to find the Minimum Spanning Tree (MST) of a weighted, undirected graph. It selects the edges with the minimum weight while avoiding cycles in the graph. The algorithm connects all vertices with the minimum possible total cost. Thus, Kruskal’s algorithm is useful in network design and optimization problems in DAA.
+
+# PRACTICAL - 11
+
+SUMMARY :
+
+ Floyd–Warshall algorithm is a dynamic programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph. It works by checking whether the path through an intermediate vertex is shorter than the existing path. The algorithm can handle negative edge weights but does not support negative weight cycles. It is useful in network routing and graph optimization problems in DAA.
+
+ CONCLUSION :
+ 
+Floyd–Warshall algorithm is an efficient dynamic programming technique used to find the shortest paths between all pairs of vertices in a graph. It systematically updates the distance matrix by considering intermediate vertices. The algorithm helps solve shortest-path problems in weighted graphs and is widely used in network routing and graph optimization. It improves our understanding of dynamic programming concepts in DAA. 
+
+# PRACTICAL - 12
+
+SUMMARY :
+
+ The Travelling Salesman Problem (TSP) is a combinatorial optimization problem that finds the shortest possible route to visit every city exactly once and return to the starting city. It aims to minimize the total travel cost or distance. TSP can be solved using different techniques such as dynamic programming, backtracking, and branch and bound. It is an important problem in Design and Analysis of Algorithms (DAA) with applications in routing, logistics, and transportation.
+
+ CONCLUSION :
+
+ The Travelling Salesman Problem (TSP) is an important optimization problem in Design and Analysis of Algorithms (DAA). It helps find the shortest possible route to visit every city exactly once and return to the starting city. This problem demonstrates how algorithms can be used to minimize travel cost and distance. TSP is widely used in transportation, logistics, route planning, and network optimization.
